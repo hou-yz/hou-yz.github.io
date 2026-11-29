@@ -1,0 +1,209 @@
+[
+  {
+    "title": "ViewRec3D: Learning to Recommend 3D Viewpoints for AI Photography",
+    "authors": "Chengzhi Zhang*, Yunzhong Hou*†, Zizheng Sun, Ming-Hsuan Yang, Chi Harold Liu",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "links": {
+      "PDF": "https://czzhang2026.github.io/ViewRec3D/ViewRec3D.pdf",
+      "Project": "https://czzhang2026.github.io/ViewRec3D/",
+      "Code": "https://github.com/anonymous1-submission/ViewRec3D"
+    },
+    "summary": "Learns to recommend better 3D camera viewpoints from expert photographs.",
+    "image": "/images/research/viewrec3d.webp",
+    "alt": "Expert photographs and reconstructed 3D views used to train ViewRec3D.",
+    "featured": 2
+  },
+  {
+    "title": "ProtoVis-Nav: Prototypical Visual Imagination for Visual-Spatial Aligned UAV Navigation",
+    "authors": "Guangyuan Sui, Yunzhong Hou, Chi Harold Liu",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.17330"
+    }
+  },
+  {
+    "title": "Learning Drone Videography Planning by Watching Videos",
+    "authors": "Yunzhong Hou, Liang Zheng, Philip Torr",
+    "venue": "ACM Multimedia",
+    "year": 2026,
+    "links": {
+      "Paper": "https://doi.org/10.1145/3767308.3835075",
+      "Project": "https://dvgformer.github.io/",
+      "Code": "https://github.com/hou-yz/dvgformer",
+      "Earlier preprint": "https://arxiv.org/abs/2412.09620"
+    },
+    "summary": "Learns how to move a drone camera for filming by watching real-world videos.",
+    "image": "/images/research/dvgformer.webp",
+    "video": "/images/research/dvgformer-teaser.mp4",
+    "alt": "DVGFormer teaser showing a drone camera flying over Sydney.",
+    "featured": 3
+  },
+  {
+    "title": "Pursuing Minimal Sufficiency in Spatial Reasoning",
+    "authors": "Yejie Guo*, Yunzhong Hou*, Wufei Ma, Meng Tang, Ming-Hsuan Yang",
+    "venue": "ICLR",
+    "year": 2026,
+    "links": {
+      "Paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c4ff64d68ba491b9048f00d25690d363-Abstract-Conference.html",
+      "Project": "https://gyj155.github.io/mssr/",
+      "Code": "https://github.com/gyj155/mssr"
+    },
+    "summary": "Uses two agents to gather and refine the 3D evidence needed to answer a spatial question.",
+    "image": "/images/research/mssr.webp",
+    "alt": "MSSR framework showing how perception and reasoning agents refine spatial evidence.",
+    "featured": 1
+  },
+  {
+    "title": "Extreme Amodal Face Detection",
+    "authors": "Changlin Song, Yunzhong Hou, Michael Randall Barnes, Rahul Shome, Dylan Campbell",
+    "venue": "WACV · Oral",
+    "year": 2026,
+    "links": {
+      "Paper": "https://openaccess.thecvf.com/content/WACV2026/html/Song_Extreme_Amodal_Face_Detection_WACV_2026_paper.html",
+      "Project": "https://charliesong1999.github.io/exaft_web/"
+    }
+  },
+  {
+    "title": "Effective Training Data Synthesis for Improving MLLM Chart Understanding",
+    "authors": "Yuwei Yang, Zeyu Zhang, Yunzhong Hou, Zhuowan Li, Gaowen Liu, Ali Payani, Yuan-Sen Ting, Liang Zheng",
+    "venue": "ICCV",
+    "year": 2025,
+    "links": {
+      "Paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Effective_Training_Data_Synthesis_for_Improving_MLLM_Chart_Understanding_ICCV_2025_paper.html",
+      "Code": "https://github.com/yuweiyang-anu/ECD"
+    }
+  },
+  {
+    "title": "REPA-E: Unlocking VAE for End-to-End Tuning of Latent Diffusion Transformers",
+    "authors": "Xingjian Leng, Jaskirat Singh, Yunzhong Hou, Zhenchang Xing, Saining Xie, Liang Zheng",
+    "venue": "ICCV",
+    "year": 2025,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2504.10483",
+      "Project": "https://end2end-diffusion.github.io/",
+      "Code": "https://github.com/End2End-Diffusion/REPA-E",
+      "Twitter": "https://x.com/1jaskiratsingh/status/1912634637291254127"
+    }
+  },
+  {
+    "title": "Learning to Select Camera Views: Efficient Multiview Understanding at Few Glances",
+    "authors": "Yunzhong Hou, Stephen Gould, Liang Zheng",
+    "venue": "Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2024,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2303.06145",
+      "Code": "https://github.com/hou-yz/MVSelect"
+    }
+  },
+  {
+    "title": "Scalable Deep Color Quantization: a Cluster Imitation Approach",
+    "authors": "Yunzhong Hou, Stephen Gould, Liang Zheng",
+    "venue": "IEEE Transaction on Image Processing (IEEE TIP)",
+    "year": 2024,
+    "links": {
+      "Paper": "https://ieeexplore.ieee.org/document/10596087",
+      "Code": "https://github.com/hou-yz/color_distillation_clustering"
+    }
+  },
+  {
+    "title": "View-coherent correlation consistency for semi-supervised semantic segmentation",
+    "authors": "Yunzhong Hou, Stephen Gould, Liang Zheng",
+    "venue": "Pattern Recognition (PR)",
+    "year": 2024,
+    "links": {
+      "Paper": "https://www.sciencedirect.com/science/article/pii/S0031320323007860"
+    }
+  },
+  {
+    "title": "Optimizing Camera Configurations for Multi-View Pedestrian Detection",
+    "authors": "Yunzhong Hou, Xingjian Leng, Tom Gedeon, Liang Zheng",
+    "venue": "arXiv preprint",
+    "year": 2023,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2312.02144",
+      "Code": "https://github.com/hou-yz/MVconfig"
+    }
+  },
+  {
+    "title": "Adaptive Affinity for Associations in Multi-Target Multi-Camera Tracking",
+    "authors": "Yunzhong Hou, Zhongdao Wang, Shengjin Wang, Liang Zheng",
+    "venue": "IEEE Transaction on Image Processing (IEEE TIP)",
+    "year": 2022,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2112.07664",
+      "Code": "https://github.com/hou-yz/DeepCC-local"
+    }
+  },
+  {
+    "title": "Multiview Detection with Shadow Transformer (and View-Coherent Data Augmentation)",
+    "authors": "Yunzhong Hou, Liang Zheng",
+    "venue": "ACM Multimedia (ACM MM)",
+    "year": 2021,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2108.05888",
+      "Code": "https://github.com/hou-yz/MVDeTr"
+    }
+  },
+  {
+    "title": "Ranking Models in Unlabeled New Environments",
+    "authors": "Xiaoxiao Sun, Yunzhong Hou, Weijian Deng, Hongdong Li, Liang Zheng",
+    "venue": "International Conference on Computer Vision (ICCV)",
+    "year": 2021,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2108.10310",
+      "Code": "https://github.com/sxzrt/Proxy-Set"
+    }
+  },
+  {
+    "title": "Visualizing Adapted Knowledge in Domain Transfer",
+    "authors": "Yunzhong Hou, Liang Zheng",
+    "venue": "Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2021,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2104.10602",
+      "Code": "https://github.com/hou-yz/DA_visualization"
+    }
+  },
+  {
+    "title": "Multiview Pedestrian Detection with Feature Perspective Transformation",
+    "authors": "Yunzhong Hou, Liang Zheng, Stephen Gould",
+    "venue": "European Conference on Computer Vision (ECCV)",
+    "year": 2020,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2007.07247",
+      "Code": "https://github.com/hou-yz/MVDet"
+    }
+  },
+  {
+    "title": "Learning to Structure an Image with Few Colors",
+    "authors": "Yunzhong Hou, Liang Zheng, Stephen Gould",
+    "venue": "Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2020,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2003.07848",
+      "Code": "https://github.com/hou-yz/color_distillation"
+    }
+  },
+  {
+    "title": "Locality Aware Appearance Metric for Multi-Target Multi-Camera Tracking",
+    "authors": "Yunzhong Hou, Liang Zheng, Zhongdao Wang, Shengjin Wang",
+    "venue": "arXiv preprint",
+    "year": 2019,
+    "links": {
+      "Paper": "https://arxiv.org/abs/1911.12037",
+      "Code": "https://github.com/hou-yz/DeepCC-local"
+    }
+  },
+  {
+    "title": "Improving Device-Edge Cooperative Inference of Deep Learning via 2-Step Pruning",
+    "authors": "Wenqi Shi, Yunzhong Hou, Sheng Zhou, Zhisheng Niu, Yang Zhang, Lu Geng",
+    "venue": "IEEE INFOCOM Workshop",
+    "year": 2019,
+    "links": {
+      "Paper": "https://arxiv.org/abs/1903.03472",
+      "Code": "https://github.com/hou-yz/pytorch-pruning-2step"
+    }
+  }
+]

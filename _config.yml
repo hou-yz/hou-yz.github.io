@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Yunzhong Hou's Academic Page"
+title                    : "Yunzhong Hou"
 title_separator          : "-"
 name                     : &name "Yunzhong Hou"
-description              : &description "Research Fellow @ ANU"
+description              : &description "Tenure-track professor at Beijing Institute of Technology"
 url                      : https://hou-yz.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "hou-yz/hou-yz.github.io"
@@ -25,21 +25,21 @@ author:
   avatar           : "id_jervis_bay.jpeg"
   name             : "Yunzhong Hou"
   pronouns         : # example: "she/her"  
-  bio              : "Research Fellow @ ANU\n AI photography and videography, 3D Vision, AIGC, embodied AI"
-  location         : "Canberra, Australia"
-  employer         : "Australian National University"
+  bio              : "Tenure-track professor · Spatial intelligence and embodied intelligence"
+  location         : "Beijing, China"
+  employer         : "Beijing Institute of Technology"
   uri              : # URL
-  email            : "yunzhong.hou@anu.edu.au" 
+  email            : "yunzhong.hou@bit.edu.cn"
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=pFD8DoIAAAAJ"
   impactstory      : # URL
-  orcid            : "http://orcid.org/0000-0002-6916-4789"
+  orcid            : # "http://orcid.org/0000-0002-6916-4789"
   semantic         : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : "https://www.researchgate.net/profile/Yunzhong-Hou-2" # URL
+  researchgate     : # URL "https://www.researchgate.net/profile/Yunzhong-Hou-2" 
   scopus           : # URL
 
   # Repositories and software development
@@ -60,7 +60,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "yunzhong-hou-693794103" # Username
+  linkedin         : # "yunzhong-hou-693794103" # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -68,13 +68,13 @@ author:
   steam            : # Username
   telegram         : # URL
   tumblr           : # Username
-  twitter          : "YunzhongH" # Username for X / Twitter
+  twitter          : # "YunzhongH" # Username for X / Twitter
   vine             : # Username
   weibo            : # Username
   wikipedia        : # Username
   xing             : # Username
   youtube          : # Username
-  zhihu            : "wo-shuo-de-shi-ba" # Username
+  zhihu            : # "wo-shuo-de-shi-ba" # Username
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:

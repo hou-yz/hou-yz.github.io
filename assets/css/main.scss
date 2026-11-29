@@ -41,3 +41,60 @@
     "vendor/font-awesome/brands",
     "vendor/magnific-popup/magnific-popup"
 ;
+.research-entry {
+  margin: 0 0 1rem;
+  padding: 0 0 1rem;
+  border-bottom: 1px solid var(--global-border-color);
+
+  h3 {
+    margin: 0 0 .35rem;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  p {
+    margin: 0 0 .3rem;
+    font-size: .85rem;
+  }
+}
+
+.research-entry--featured {
+  display: grid;
+  gap: .75rem;
+
+  @media (min-width: 36em) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: start;
+    gap: 1rem;
+  }
+
+  img,
+  video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #fff;
+    border: 1px solid var(--global-border-color);
+    border-radius: .3rem;
+  }
+}
+
+.research-entry__venue {
+  font-weight: 600;
+}
+
+.page__content .research-entry__links,
+.archive .research-entry__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .85rem;
+  margin: .4rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: .8rem;
+
+  li {
+    margin: 0;
+  }
+}

@@ -1,0 +1,24 @@
+{% assign paper = include.paper %}
+<article class="research-entry{% if include.featured %} research-entry--featured{% endif %}">
+  {% if include.featured %}
+    {% if paper.video %}
+      <video autoplay muted loop playsinline controls poster="{{ paper.image | relative_url }}" aria-label="{{ paper.alt | escape }}">
+        <source src="{{ paper.video | relative_url }}" type="video/mp4">
+        <a href="{{ paper.video | relative_url }}">{{ paper.alt | escape }}</a>
+      </video>
+    {% else %}
+      <img src="{{ paper.image | relative_url }}" alt="{{ paper.alt | escape }}" loading="lazy">
+    {% endif %}
+  {% endif %}
+  <div>
+    <h3>{{ paper.title | escape }}</h3>
+    {% if include.featured %}<p>{{ paper.summary | escape }}</p>{% endif %}
+    <p>{{ paper.authors | escape | replace: 'Yunzhong Hou', '<strong>Yunzhong Hou</strong>' }}</p>
+    <p class="research-entry__venue">{{ paper.venue | escape }}, {{ paper.year }}</p>
+    <ul class="research-entry__links">
+      {% for link in paper.links %}
+        <li><a href="{{ link[1] | escape }}" aria-label="{{ link[0] | escape }} for {{ paper.title | escape }}">{{ link[0] | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</article>

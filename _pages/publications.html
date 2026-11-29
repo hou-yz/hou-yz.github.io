@@ -5,32 +5,14 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>For the latest publication list, see my <a href="{{ site.author.googlescholar }}">Google Scholar profile</a>. * Equal contribution. † Corresponding author.</p>
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+{% assign publications_by_year = site.data.research | group_by: 'year' %}
+{% for year in publications_by_year %}
+  <section aria-labelledby="publications-{{ year.name }}">
+    <h2 id="publications-{{ year.name }}">{{ year.name }}</h2>
+    {% for paper in year.items %}
+      {% include research-entry.html paper=paper %}
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  </section>
+{% endfor %}
